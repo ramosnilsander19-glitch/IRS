@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Impuesto sobre la renta</title>
+</head>
+<body>
+    <script>
+  let calsueldo = parseFloat(prompt("Digite su sueldo anual:"));
+  let escalaanual = 416220.00;
+
+  if (calsueldo <= 416220.00) {
+    document.write("No te cobran impuesto sobre la renta sueldo es de: " + calsueldo);
+  }
+
+  if (calsueldo >= 416220.01 && calsueldo <= 624329.00) {
+    calsueldo = ((calsueldo - escalaanual) * (0.15)) / 12;
+    document.write("Tienes que pagar: " + calsueldo + " de impuesto sobre la renta");
+  }
+
+  if (calsueldo >= 624329.01 && calsueldo <= 867123.00) {
+    calsueldo = (31216.00 + ((calsueldo - escalaanual) * (0.20))) / 12;
+    document.write("Tienes que pagar: " + calsueldo + " de impuesto sobre la renta");
+  }
+
+  if (calsueldo >= 867123.01) {
+    calsueldo = (79776.00 + ((calsueldo - escalaanual) * (0.25))) / 12;
+    document.write("Tienes que pagar: " + calsueldo + " de impuesto sobre la renta");
+  }
+</script>
+    
+</body>
+</html>
